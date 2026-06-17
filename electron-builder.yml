@@ -9,6 +9,9 @@ asarUnpack:
   - "node_modules/uiohook-napi/**"
   - "dist/Wallpapers/**"
 
+buildDependenciesFromSource: false
+npmRebuild: false
+
 extraResources:
   - from: bin
     to: bin
@@ -21,6 +24,7 @@ files:
 
 win:
   icon: assets/icons/Document.ico
+  signAndEditExecutable: false
   target:
     - target: nsis
       arch: [x64]

@@ -13,6 +13,9 @@
     "lint": "eslint --ext .ts,.tsx .",
     "typecheck": "tsc --noEmit"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": ["electron", "esbuild", "uiohook-napi"]
+  },
   "dependencies": {
     "uiohook-napi": "^1.5.4"
   },
