@@ -9,15 +9,6 @@
 </div>
 
 
-<video src="https://github.com/user-attachments/assets/ffbd5351-27c8-41ba-bd12-31ded307c6ac"
-       autoplay
-       muted
-       loop
-       controls
-       playsinline
-       style="max-width: 100%;">
-</video>
-
 ---
 
 Orb Recorder is an open-source desktop screen recorder that automatically applies **smooth zoom and pan effects** to your recordings. Every mouse click and scroll triggers a spring-animated camera movement, producing polished output without any manual editing.
